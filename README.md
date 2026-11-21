@@ -117,19 +117,6 @@ Built with TypeScript, Node.js, and React on Google Cloud (Vertex AI, Firestore,
 <tr>
 <td width="50%" valign="top">
 
-#### 🖥️ [kiokuflow-desktop](https://github.com/takeshy/kiokuflow-desktop)
-
-![Main focus](https://img.shields.io/badge/⚡_main_focus-8E75B2?style=flat-square)
-
-A **local-first desktop workspace** that turns your notes, documents, and workflows into context for AI.
-
-Everything I've learned from the Obsidian plugins, rebuilt as a standalone app — your files stay yours, the AI comes to them. This is where most of my energy goes from here on.
-
-→ Extended by [gemihub-gdrive](https://github.com/takeshy/gemihub-gdrive), [hub-ronginus](https://github.com/takeshy/hub-ronginus), [hub-accounting](https://github.com/takeshy/hub-accounting), [hub-audio-score](https://github.com/takeshy/hub-audio-score)
-
-</td>
-<td width="50%" valign="top">
-
 #### 🌐 [kiokuflow](https://github.com/takeshy/kiokuflow)
 
 ![Web app](https://img.shields.io/badge/☁️_web_app-4285F4?style=flat-square)
@@ -141,9 +128,7 @@ PDFs, EPUBs, Markdown notes, highlights, memos, dashboards, chat, and workflows 
 → [Try it at kiokuflow.net](https://kiokuflow.net)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 #### 🎙️ [speech-popup](https://github.com/takeshy/speech-popup)
 
@@ -161,7 +146,7 @@ Use browser speech recognition or bring your own OpenAI-compatible, whisper.cpp,
 
 ### 🔌 The Obsidian AI plugin family
 
-The other half of my time goes here. **One idea, three engines** — pick the one that matches how you want your AI to run, then plug the companion plugins into it.
+**One idea, three engines** — pick the one that matches how you want your AI to run, then plug the companion plugins into it.
 
 <table>
 <tr>
@@ -253,7 +238,7 @@ I also build a family of lightweight **SKK Japanese input tools** around the sam
 
 #### 🌐 [chrome-skk-lite](https://github.com/takeshy/chrome-skk-lite)
 
-SKK directly inside Chrome input fields, plus a clipboard input window for places extensions cannot reach. The same engine is also available as a kiokuflow-desktop plugin.
+SKK directly inside Chrome input fields, plus a clipboard input window for places extensions cannot reach.
 
 </td>
 <td width="33%" valign="top">
