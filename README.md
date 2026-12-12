@@ -157,7 +157,7 @@ Use browser speech recognition or bring your own OpenAI-compatible, whisper.cpp,
 
 ---
 
-### 🔌 The Obsidian AI plugin family
+### 🔌 Obsidian plugins and developer tools
 
 Choose an AI engine for your vault. Each one also works with Discussion Hub and Dashboard Hub.
 
@@ -194,6 +194,12 @@ Fully private, no cloud required. Vault tools, MCP servers, RAG, encryption, and
 </table>
 
 🗣️ **[Discussion Hub](https://github.com/takeshy/obsidian-discussion-hub)** — AI plugins register their models at runtime, so models from *different providers* can argue in the same structured discussion. Assign roles, run turns, let them conclude, then have a separate set of voters pick a winner.
+
+🔗 **[LLM Connect Hub](https://github.com/takeshy/obsidian-llm-connect-hub)** — Connect Discord and Kakeratta to LLM Hub in Obsidian on desktop. Choose a model, search index and skills for each Discord channel, or let Kakeratta personas answer questions using notes from vault folders you select.
+
+✍️ **[Wysimark Editor](https://github.com/takeshy/obsidian-wysimark)** — Edit notes visually while keeping them in plain Markdown. Build tables, insert images from your vault and preview callouts and Mermaid diagrams as you write.
+
+📱 **[Obsidian Mobile Test](https://github.com/takeshy/obsidian-mobile-test)** — Test a plugin on your phone while you develop it. A script builds the plugin and pushes it to a separate repository, where GitHub Actions publishes a release you can install through BRAT under a separate plugin ID.
 
 ---
 
@@ -330,7 +336,7 @@ Pure Lua SKK for Neovim insert and command-line modes, with no Node.js or Denops
 
 <br>
 
-**Obsidian / knowledge tools** — [obsidian-wysimark](https://github.com/takeshy/obsidian-wysimark) (WYSIWYG Markdown editing that keeps files pure Markdown), [obsidian-work-log](https://github.com/takeshy/obsidian-work-log), [obsidian-gitlog-summary](https://github.com/takeshy/obsidian-gitlog-summary), [obsidian-gdrive-vault](https://github.com/takeshy/obsidian-gdrive-vault)
+**Obsidian / knowledge tools** — [obsidian-work-log](https://github.com/takeshy/obsidian-work-log), [obsidian-gitlog-summary](https://github.com/takeshy/obsidian-gitlog-summary), [obsidian-gdrive-vault](https://github.com/takeshy/obsidian-gdrive-vault)
 
 **kiokuflow ecosystem** — [kiokuflow-gdrive](https://github.com/takeshy/kiokuflow-gdrive) (Desktop Drive sync), [hub-ronginus](https://github.com/takeshy/hub-ronginus) (AI debate arena), [hub-accounting](https://github.com/takeshy/hub-accounting) (Beancount-compatible bookkeeping), [hub-audio-score](https://github.com/takeshy/hub-audio-score) (audio → sheet music), [llm-hub-skills](https://github.com/takeshy/llm-hub-skills)
 
