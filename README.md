@@ -2,7 +2,8 @@
 
 <p align="center">
   Software engineer in Yokohama, Japan — building <b>local-first AI tooling</b><br>
-  for Obsidian, the terminal, and the desktop.
+  for Obsidian, the terminal, and the desktop.<br>
+  My Obsidian plugins have been downloaded <b>97,000+</b> times.
 </p>
 
 <p align="center">
@@ -18,6 +19,52 @@
 - 🔌 **Obsidian plugins** — a family of "Hub" plugins bringing chat, MCP servers, semantic search, dashboards, and WYSIWYG editing into the vault.
 - 🛠️ **Small, dependency-free Go tools** — MCP servers, log monitors, file watchers, a PDF splitter. Single binary, no runtime.
 - ⌨️ **Japanese input & editor tooling** — lightweight SKK for the browser, desktop, Omarchy, and Neovim, because the keyboard is where the work happens.
+
+---
+
+### 🔌 Obsidian plugins and developer tools
+
+Choose an AI engine for your vault. Each one also works with Discussion Hub and Dashboard Hub. Together, my Obsidian plugins have been downloaded more than 97,000 times.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### ✨ [Gemini Helper](https://github.com/takeshy/obsidian-gemini-helper)
+
+![](https://img.shields.io/github/stars/takeshy/obsidian-gemini-helper?style=flat-square&label=%E2%98%85&color=E3B341) ![](https://img.shields.io/badge/downloads-32k%2B-7C3AED?style=flat-square)
+
+Google Gemini, desktop **and** mobile. AI chat, workflow automation, RAG, and an LLM Wiki (OKF).
+
+</td>
+<td width="33%" valign="top">
+
+#### 🔀 [LLM Hub](https://github.com/takeshy/obsidian-llm-hub)
+
+![](https://img.shields.io/github/stars/takeshy/obsidian-llm-hub?style=flat-square&label=%E2%98%85&color=E3B341) ![](https://img.shields.io/badge/downloads-13k%2B-7C3AED?style=flat-square)
+
+Bring your own backend: Gemini, OpenAI, OpenRouter, Grok, Ollama, or a CLI — all behind one UI.
+
+</td>
+<td width="33%" valign="top">
+
+#### 🔒 [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
+
+![](https://img.shields.io/github/stars/takeshy/obsidian-local-llm-hub?style=flat-square&label=%E2%98%85&color=E3B341) ![](https://img.shields.io/badge/downloads-35k%2B-7C3AED?style=flat-square)
+
+Fully private, no cloud required. Vault tools, MCP servers, RAG, encryption, and edit history.
+
+</td>
+</tr>
+</table>
+
+🗣️ **[Discussion Hub](https://github.com/takeshy/obsidian-discussion-hub)** — AI plugins register their models at runtime, so models from *different providers* can argue in the same structured discussion. Assign roles, run turns, let them conclude, then have a separate set of voters pick a winner.
+
+🔗 **[LLM Connect Hub](https://github.com/takeshy/obsidian-llm-connect-hub)** — Connect Discord and Kakeratta to LLM Hub in Obsidian on desktop. Choose a model, search index and skills for each Discord channel, or let Kakeratta personas answer questions using notes from vault folders you select.
+
+✍️ **[Wysimark Editor](https://github.com/takeshy/obsidian-wysimark)** — Edit notes visually while keeping them in plain Markdown. Build tables, insert images from your vault and preview callouts and Mermaid diagrams as you write.
+
+📱 **[Obsidian Mobile Test](https://github.com/takeshy/obsidian-mobile-test)** — Test a plugin on your phone while you develop it. A script builds the plugin and pushes it to a separate repository, where GitHub Actions publishes a release you can install through BRAT under a separate plugin ID.
 
 ---
 
@@ -151,52 +198,6 @@ Use browser speech recognition or bring your own OpenAI-compatible, whisper.cpp,
 </td>
 </tr>
 </table>
-
----
-
-### 🔌 Obsidian plugins and developer tools
-
-Choose an AI engine for your vault. Each one also works with Discussion Hub and Dashboard Hub.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-#### ✨ [Gemini Helper](https://github.com/takeshy/obsidian-gemini-helper)
-
-![](https://img.shields.io/github/stars/takeshy/obsidian-gemini-helper?style=flat-square&label=%E2%98%85&color=E3B341)
-
-Google Gemini, desktop **and** mobile. AI chat, workflow automation, RAG, and an LLM Wiki (OKF).
-
-</td>
-<td width="33%" valign="top">
-
-#### 🔀 [LLM Hub](https://github.com/takeshy/obsidian-llm-hub)
-
-![](https://img.shields.io/github/stars/takeshy/obsidian-llm-hub?style=flat-square&label=%E2%98%85&color=E3B341)
-
-Bring your own backend: Gemini, OpenAI, OpenRouter, Grok, Ollama, or a CLI — all behind one UI.
-
-</td>
-<td width="33%" valign="top">
-
-#### 🔒 [Local LLM Hub](https://github.com/takeshy/obsidian-local-llm-hub)
-
-![](https://img.shields.io/github/stars/takeshy/obsidian-local-llm-hub?style=flat-square&label=%E2%98%85&color=E3B341)
-
-Fully private, no cloud required. Vault tools, MCP servers, RAG, encryption, and edit history.
-
-</td>
-</tr>
-</table>
-
-🗣️ **[Discussion Hub](https://github.com/takeshy/obsidian-discussion-hub)** — AI plugins register their models at runtime, so models from *different providers* can argue in the same structured discussion. Assign roles, run turns, let them conclude, then have a separate set of voters pick a winner.
-
-🔗 **[LLM Connect Hub](https://github.com/takeshy/obsidian-llm-connect-hub)** — Connect Discord and Kakeratta to LLM Hub in Obsidian on desktop. Choose a model, search index and skills for each Discord channel, or let Kakeratta personas answer questions using notes from vault folders you select.
-
-✍️ **[Wysimark Editor](https://github.com/takeshy/obsidian-wysimark)** — Edit notes visually while keeping them in plain Markdown. Build tables, insert images from your vault and preview callouts and Mermaid diagrams as you write.
-
-📱 **[Obsidian Mobile Test](https://github.com/takeshy/obsidian-mobile-test)** — Test a plugin on your phone while you develop it. A script builds the plugin and pushes it to a separate repository, where GitHub Actions publishes a release you can install through BRAT under a separate plugin ID.
 
 ---
 
@@ -363,9 +364,10 @@ Pure Lua SKK for Neovim insert and command-line modes, with no Node.js or Denops
 ### 📊 By the numbers
 
 <p align="center">
-  <img alt="Public repos" src="https://img.shields.io/badge/public_repos-65%2B-3178C6?style=for-the-badge&logo=github&logoColor=white">
+  <img alt="Public repos" src="https://img.shields.io/badge/public_repos-80%2B-3178C6?style=for-the-badge&logo=github&logoColor=white">
   <img alt="Followers" src="https://img.shields.io/github/followers/takeshy?style=for-the-badge&logo=github&logoColor=white&label=followers&color=181717">
-  <img alt="Stars" src="https://img.shields.io/badge/⭐_stars_earned-240%2B-E3B341?style=for-the-badge">
+  <img alt="Obsidian downloads" src="https://img.shields.io/badge/obsidian_downloads-97k%2B-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white">
+  <img alt="Stars" src="https://img.shields.io/badge/⭐_stars_earned-350%2B-E3B341?style=for-the-badge">
   <img alt="Since 2009" src="https://img.shields.io/badge/on_github_since-2009-57A143?style=for-the-badge">
 </p>
 
