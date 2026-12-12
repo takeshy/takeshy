@@ -23,7 +23,7 @@
 
 ---
 
-### 🔌 Obsidian plugins and developer tools
+### 🔌 Obsidian plugins
 
 Choose an AI engine for your vault. Each one also works with Discussion Hub and Dashboard Hub. Together, my Obsidian plugins have been downloaded more than 97,000 times.
 
@@ -66,6 +66,59 @@ Fully private, no cloud required. Vault tools, MCP servers, RAG, encryption, and
 ✍️ **[Wysimark Editor](https://github.com/takeshy/obsidian-wysimark)** — Edit notes visually while keeping them in plain Markdown. Build tables, insert images from your vault and preview callouts and Mermaid diagrams as you write.
 
 📱 **[Obsidian Mobile Test](https://github.com/takeshy/obsidian-mobile-test)** — Test a plugin on your phone while you develop it. A script builds the plugin and pushes it to a separate repository, where GitHub Actions publishes a release you can install through BRAT under a separate plugin ID.
+
+#### 📓 More plugins
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📊 [Dashboard Hub](https://github.com/takeshy/obsidian-dashboard-hub)
+
+![Dashboard Hub with a Kanban board, calendar and activity Timeline](https://raw.githubusercontent.com/takeshy/obsidian-dashboard-hub/main/docs/images/dashboard-overview.png)
+
+Arrange Kanban boards, calendars and reading memos on **one dashboard**. Move a task to *Done* or save a quote from a PDF and Dashboard Hub can log it in your daily Markdown Timeline.
+
+Connect an AI plugin to ask questions about a passage or use `@ai` in a Timeline thread.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔄 [kiokuflow – Drive Sync for Obsidian](https://github.com/takeshy/obsidian-kiokuflow)
+
+![Drive Sync preview with options to open each note or compare changes before pulling](https://raw.githubusercontent.com/takeshy/obsidian-kiokuflow/main/docs/images/gemihub_connection/pull_to_local.png)
+
+Sync notes, PDFs and images **both ways** between your Obsidian vault and your kiokuflow workspace on Google Drive.
+
+Preview changes before you push or pull. If you edited a note in both places, compare the versions line by line and choose which one to keep.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧾 [Accounting](https://github.com/takeshy/obsidian-accounting)
+
+![Accounting showing recent transactions and monthly trends in income, expenses and net worth](https://raw.githubusercontent.com/takeshy/obsidian-accounting/main/docs/accounting.png)
+
+Keep **double-entry books** in plain-text Beancount files in your vault. Record a transaction and see how it changes your income, expenses and net worth.
+
+Import bank statements from CSV. With the optional [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) integration, a cloud model or a local model on desktop can draft entries from receipts for your review.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎼 [Audio Score](https://github.com/takeshy/obsidian-audio-score)
+
+![Audio Score showing sheet music with playback and export controls](https://raw.githubusercontent.com/takeshy/obsidian-audio-score/main/docs/images/obsidian-score.png)
+
+Turn a recording into **playable sheet music** on desktop. Basic Pitch transcribes the audio offline, so it stays on your device.
+
+On desktop or mobile, open a saved score or MIDI file, play from any measure and export a printable PDF.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -195,61 +248,6 @@ Ask about the selection using a local model, a cloud API or a coding CLI. Add [G
 A resident **voice dictation popup** for Windows, Linux, and macOS. Press a hotkey, speak, edit the transcript, then press Enter to paste it into the app you were using.
 
 Use browser speech recognition or bring your own OpenAI-compatible, whisper.cpp, Microsoft MAI Transcribe, Gemini, or Vertex AI service. The popup supports English and Japanese, voice commands, retryable recordings, and keyboard-first editing.
-
-</td>
-</tr>
-</table>
-
----
-
-### 📓 More Obsidian plugins
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 📊 [Dashboard Hub](https://github.com/takeshy/obsidian-dashboard-hub)
-
-![Dashboard Hub with a Kanban board, calendar and activity Timeline](https://raw.githubusercontent.com/takeshy/obsidian-dashboard-hub/main/docs/images/dashboard-overview.png)
-
-Arrange Kanban boards, calendars and reading memos on **one dashboard**. Move a task to *Done* or save a quote from a PDF and Dashboard Hub can log it in your daily Markdown Timeline.
-
-Connect an AI plugin to ask questions about a passage or use `@ai` in a Timeline thread.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔄 [kiokuflow – Drive Sync for Obsidian](https://github.com/takeshy/obsidian-kiokuflow)
-
-![Drive Sync preview with options to open each note or compare changes before pulling](https://raw.githubusercontent.com/takeshy/obsidian-kiokuflow/main/docs/images/gemihub_connection/pull_to_local.png)
-
-Sync notes, PDFs and images **both ways** between your Obsidian vault and your kiokuflow workspace on Google Drive.
-
-Preview changes before you push or pull. If you edited a note in both places, compare the versions line by line and choose which one to keep.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧾 [Accounting](https://github.com/takeshy/obsidian-accounting)
-
-![Accounting showing recent transactions and monthly trends in income, expenses and net worth](https://raw.githubusercontent.com/takeshy/obsidian-accounting/main/docs/accounting.png)
-
-Keep **double-entry books** in plain-text Beancount files in your vault. Record a transaction and see how it changes your income, expenses and net worth.
-
-Import bank statements from CSV. With the optional [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) integration, a cloud model or a local model on desktop can draft entries from receipts for your review.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎼 [Audio Score](https://github.com/takeshy/obsidian-audio-score)
-
-![Audio Score showing sheet music with playback and export controls](https://raw.githubusercontent.com/takeshy/obsidian-audio-score/main/docs/images/obsidian-score.png)
-
-Turn a recording into **playable sheet music** on desktop. Basic Pitch transcribes the audio offline, so it stays on your device.
-
-On desktop or mobile, open a saved score or MIDI file, play from any measure and export a printable PDF.
 
 </td>
 </tr>
