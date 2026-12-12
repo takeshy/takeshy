@@ -113,21 +113,20 @@ Built with TypeScript, Node.js, and React on Google Cloud (Vertex AI, Firestore,
 
 ### 🌟 What I'm building right now
 
+#### 🌐 [kiokuflow](https://github.com/takeshy/kiokuflow) — An AI workspace for your Google Drive
+
+Choose **Gemini, OpenAI, OpenRouter, or OpenCode Go** to chat about your files. With Gemini or OpenAI, you can also talk through a document by voice.
+
+<a href="https://kiokuflow.net"><img src="https://raw.githubusercontent.com/takeshy/kiokuflow/main/public/images/chat_rag_en.png" alt="kiokuflow with Google Drive files on the left, a Markdown project note in the center and AI chat on the right" width="100%"></a>
+
+Highlight a passage in a PDF, EPUB, or Markdown note. Ask a question about it or save a memo that links back to the exact passage.
+
+Your memos, dashboards, chat history, and workflows stay in **your own Google Drive**. Edit cached notes offline and sync when you reconnect. You can also host the web app yourself.
+
+→ **[Try kiokuflow](https://kiokuflow.net)** · [Source code](https://github.com/takeshy/kiokuflow) · [Sync with Obsidian](https://github.com/takeshy/obsidian-kiokuflow)
+
 <table>
 <tr>
-<td width="50%" valign="top">
-
-#### 🌐 [kiokuflow](https://github.com/takeshy/kiokuflow)
-
-![Web app](https://img.shields.io/badge/☁️_web_app-4285F4?style=flat-square)
-
-Read, annotate, and ask Gemini about documents in **your own Google Drive** — with no external database and no lock-in.
-
-PDFs, EPUBs, Markdown notes, highlights, memos, dashboards, chat, and workflows all live together in a self-hostable, offline-first web app.
-
-→ [Try it at kiokuflow.net](https://kiokuflow.net)
-
-</td>
 <td width="50%" valign="top">
 
 #### 🖥️ [kiokuflow-desktop](https://github.com/takeshy/kiokuflow-desktop)
@@ -139,9 +138,7 @@ Read PDFs, EPUBs and Markdown side by side. Highlight a passage and write a **me
 Ask about the selection using a local model, a cloud API or a coding CLI. Add [Google Drive Sync](https://github.com/takeshy/kiokuflow-gdrive) to share your workspace with the web app.
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 #### 🎙️ [speech-popup](https://github.com/takeshy/speech-popup)
 
