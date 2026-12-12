@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://zenn.dev/takeshy"><img alt="Zenn" src="https://img.shields.io/badge/Zenn-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white"></a>
+  <a href="https://note.com/takeshy"><img alt="note" src="https://img.shields.io/badge/note-41C9B4?style=for-the-badge&logoColor=white"></a>
   <a href="https://x.com/takeshy"><img alt="X" src="https://img.shields.io/badge/@takeshy-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
@@ -374,5 +375,5 @@ Pure Lua SKK for Neovim insert and command-line modes, with no Node.js or Denops
 ---
 
 <p align="center">
-  ✍️ I write about AI tooling and development on <a href="https://zenn.dev/takeshy"><b>Zenn</b></a> — issues and PRs are always welcome on any of my repos.
+  ✍️ I write about AI tooling and development on <a href="https://zenn.dev/takeshy"><b>Zenn</b></a> and <a href="https://note.com/takeshy"><b>note</b></a> — issues and PRs are always welcome on any of my repos.
 </p>
