@@ -130,6 +130,19 @@ PDFs, EPUBs, Markdown notes, highlights, memos, dashboards, chat, and workflows 
 </td>
 <td width="50%" valign="top">
 
+#### 🖥️ [kiokuflow-desktop](https://github.com/takeshy/kiokuflow-desktop)
+
+![Desktop app](https://img.shields.io/badge/Desktop_app-2563EB?style=flat-square)
+
+Read PDFs, EPUBs and Markdown side by side. Highlight a passage and write a **memo that links back to the source**, all in a folder on your computer.
+
+Ask about the selection using a local model, a cloud API or a coding CLI. Add [Google Drive Sync](https://github.com/takeshy/kiokuflow-gdrive) to share your workspace with the web app.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### 🎙️ [speech-popup](https://github.com/takeshy/speech-popup)
 
 ![Voice anywhere](https://img.shields.io/badge/🎤_voice_anywhere-2E8B57?style=flat-square)
@@ -140,37 +153,13 @@ Use browser speech recognition or bring your own OpenAI-compatible, whisper.cpp,
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🖥️ [kiokuflow-desktop](https://github.com/takeshy/kiokuflow-desktop)
-
-![Desktop app](https://img.shields.io/badge/Desktop_app-2563EB?style=flat-square)
-
-Read PDFs, EPUBs and Markdown side by side. Highlight a passage and write a **memo that links back to the source**, all in a folder on your computer.
-
-Ask about the selection using a local model, a cloud API or a coding CLI. Add [Google Drive Sync](https://github.com/takeshy/kiokuflow-gdrive) to share your workspace with the web app.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔄 [kiokuflow – Drive Sync for Obsidian](https://github.com/takeshy/obsidian-kiokuflow)
-
-![Obsidian plugin](https://img.shields.io/badge/Obsidian_plugin-7C3AED?style=flat-square)
-
-Sync notes, PDFs and images **both ways** between your Obsidian vault and your kiokuflow workspace on Google Drive.
-
-Preview changes before you push or pull. If you edited a note in both places, compare the versions line by line and choose which one to keep.
-
-</td>
-</tr>
 </table>
 
 ---
 
 ### 🔌 The Obsidian AI plugin family
 
-**One idea, three engines** — pick the one that matches how you want your AI to run, then plug the companion plugins into it.
+Choose an AI engine for your vault. Each one also works with Discussion Hub and Dashboard Hub.
 
 <table>
 <tr>
@@ -204,16 +193,37 @@ Fully private, no cloud required. Vault tools, MCP servers, RAG, encryption, and
 </tr>
 </table>
 
-**Companion plugins connect to whichever engine you installed** — they supply no models of their own, they borrow yours:
-
-- 🗣️ **[Discussion Hub](https://github.com/takeshy/obsidian-discussion-hub)** — AI plugins register their models at runtime, so models from *different providers* can argue in the same structured discussion. Assign roles, run turns, let them conclude, then have a separate set of voters pick a winner.
-- 📊 **[Dashboard Hub](https://github.com/takeshy/obsidian-dashboard-hub)** — AI is optional, but connect an engine and it can answer questions about selected text or reading memos, generate and edit a Base, rewrite Timeline posts, and build and run Workflows. It shares its Base directory and Timeline name with the connected plugin, so date-based questions read one day's file instead of scanning everything.
+🗣️ **[Discussion Hub](https://github.com/takeshy/obsidian-discussion-hub)** — AI plugins register their models at runtime, so models from *different providers* can argue in the same structured discussion. Assign roles, run turns, let them conclude, then have a separate set of voters pick a winner.
 
 ---
 
-### 📓 Bookkeeping and sheet music in Obsidian
+### 📓 More Obsidian plugins
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📊 [Dashboard Hub](https://github.com/takeshy/obsidian-dashboard-hub)
+
+![Dashboard Hub with a Kanban board, calendar and activity Timeline](https://raw.githubusercontent.com/takeshy/obsidian-dashboard-hub/main/docs/images/dashboard-overview.png)
+
+Arrange Kanban boards, calendars and reading memos on **one dashboard**. Move a task to *Done* or save a quote from a PDF and Dashboard Hub can log it in your daily Markdown Timeline.
+
+Connect an AI plugin to ask questions about a passage or use `@ai` in a Timeline thread.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔄 [kiokuflow – Drive Sync for Obsidian](https://github.com/takeshy/obsidian-kiokuflow)
+
+![Drive Sync preview with options to open each note or compare changes before pulling](https://raw.githubusercontent.com/takeshy/obsidian-kiokuflow/main/docs/images/gemihub_connection/pull_to_local.png)
+
+Sync notes, PDFs and images **both ways** between your Obsidian vault and your kiokuflow workspace on Google Drive.
+
+Preview changes before you push or pull. If you edited a note in both places, compare the versions line by line and choose which one to keep.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
