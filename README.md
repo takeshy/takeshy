@@ -140,6 +140,30 @@ Use browser speech recognition or bring your own OpenAI-compatible, whisper.cpp,
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🖥️ [kiokuflow-desktop](https://github.com/takeshy/kiokuflow-desktop)
+
+![Desktop app](https://img.shields.io/badge/Desktop_app-2563EB?style=flat-square)
+
+Read PDFs, EPUBs and Markdown side by side. Highlight a passage and write a **memo that links back to the source**, all in a folder on your computer.
+
+Ask about the selection using a local model, a cloud API or a coding CLI. Add [Google Drive Sync](https://github.com/takeshy/kiokuflow-gdrive) to share your workspace with the web app.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔄 [kiokuflow – Drive Sync for Obsidian](https://github.com/takeshy/obsidian-kiokuflow)
+
+![Obsidian plugin](https://img.shields.io/badge/Obsidian_plugin-7C3AED?style=flat-square)
+
+Sync notes, PDFs and images **both ways** between your Obsidian vault and your kiokuflow workspace on Google Drive.
+
+Preview changes before you push or pull. If you edited a note in both places, compare the versions line by line and choose which one to keep.
+
+</td>
+</tr>
 </table>
 
 ---
@@ -184,6 +208,37 @@ Fully private, no cloud required. Vault tools, MCP servers, RAG, encryption, and
 
 - 🗣️ **[Discussion Hub](https://github.com/takeshy/obsidian-discussion-hub)** — AI plugins register their models at runtime, so models from *different providers* can argue in the same structured discussion. Assign roles, run turns, let them conclude, then have a separate set of voters pick a winner.
 - 📊 **[Dashboard Hub](https://github.com/takeshy/obsidian-dashboard-hub)** — AI is optional, but connect an engine and it can answer questions about selected text or reading memos, generate and edit a Base, rewrite Timeline posts, and build and run Workflows. It shares its Base directory and Timeline name with the connected plugin, so date-based questions read one day's file instead of scanning everything.
+
+---
+
+### 📓 Bookkeeping and sheet music in Obsidian
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧾 [Accounting](https://github.com/takeshy/obsidian-accounting)
+
+![Accounting showing recent transactions and monthly trends in income, expenses and net worth](https://raw.githubusercontent.com/takeshy/obsidian-accounting/main/docs/accounting.png)
+
+Keep **double-entry books** in plain-text Beancount files in your vault. Record a transaction and see how it changes your income, expenses and net worth.
+
+Import bank statements from CSV. With the optional [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) integration, a cloud model or a local model on desktop can draft entries from receipts for your review.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎼 [Audio Score](https://github.com/takeshy/obsidian-audio-score)
+
+![Audio Score showing sheet music with playback and export controls](https://raw.githubusercontent.com/takeshy/obsidian-audio-score/main/docs/images/obsidian-score.png)
+
+Turn a recording into **playable sheet music** on desktop. Basic Pitch transcribes the audio offline, so it stays on your device.
+
+On desktop or mobile, open a saved score or MIDI file, play from any measure and export a printable PDF.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -265,9 +320,9 @@ Pure Lua SKK for Neovim insert and command-line modes, with no Node.js or Denops
 
 <br>
 
-**Obsidian / knowledge tools** — [obsidian-wysimark](https://github.com/takeshy/obsidian-wysimark) (WYSIWYG Markdown editing that keeps files pure Markdown), [obsidian-work-log](https://github.com/takeshy/obsidian-work-log), [obsidian-gitlog-summary](https://github.com/takeshy/obsidian-gitlog-summary), [obsidian-gdrive-vault](https://github.com/takeshy/obsidian-gdrive-vault), [obsidian-gemihub](https://github.com/takeshy/obsidian-gemihub)
+**Obsidian / knowledge tools** — [obsidian-wysimark](https://github.com/takeshy/obsidian-wysimark) (WYSIWYG Markdown editing that keeps files pure Markdown), [obsidian-work-log](https://github.com/takeshy/obsidian-work-log), [obsidian-gitlog-summary](https://github.com/takeshy/obsidian-gitlog-summary), [obsidian-gdrive-vault](https://github.com/takeshy/obsidian-gdrive-vault)
 
-**kiokuflow ecosystem** — [gemihub-gdrive](https://github.com/takeshy/gemihub-gdrive) (Drive sync), [hub-ronginus](https://github.com/takeshy/hub-ronginus) (AI debate arena), [hub-accounting](https://github.com/takeshy/hub-accounting) (Beancount-compatible bookkeeping), [hub-audio-score](https://github.com/takeshy/hub-audio-score) (audio → sheet music), [llm-hub-skills](https://github.com/takeshy/llm-hub-skills)
+**kiokuflow ecosystem** — [kiokuflow-gdrive](https://github.com/takeshy/kiokuflow-gdrive) (Desktop Drive sync), [hub-ronginus](https://github.com/takeshy/hub-ronginus) (AI debate arena), [hub-accounting](https://github.com/takeshy/hub-accounting) (Beancount-compatible bookkeeping), [hub-audio-score](https://github.com/takeshy/hub-audio-score) (audio → sheet music), [llm-hub-skills](https://github.com/takeshy/llm-hub-skills)
 
 **Go & infra** — [logmon-go](https://github.com/takeshy/logmon-go), [minipdfsplit](https://github.com/takeshy/minipdfsplit) (stdlib-only PDF page splitter — xref streams, object streams, RC4/AES-encrypted PDFs), [go-touch](https://github.com/takeshy/go-touch), [touch_and_go](https://github.com/takeshy/touch_and_go)
 
