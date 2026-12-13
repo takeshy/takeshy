@@ -105,7 +105,7 @@ push や pull の前に変更をプレビューできます。両方で同じノ
 
 Vault の中のプレーンテキストの Beancount ファイルで **複式簿記** の帳簿をつけます。デスクトップでも **モバイルでも** 使えます。取引を記録すると、収入、支出、純資産がどう変わるかをその場で確認できます。
 
-銀行の明細は CSV から取り込めます。任意で [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) と連携すると、デスクトップでクラウドのモデルかローカルのモデルが領収書から仕訳案を作り、確認してから保存できます。
+銀行の明細は CSV から取り込めます。デスクトップなら [LLM Hub](https://github.com/takeshy/obsidian-llm-hub)、デスクトップとモバイルなら [Gemini Helper](https://github.com/takeshy/obsidian-gemini-helper) と連携すると、文章や領収書から AI が仕訳案を作り、確認してから保存できます。Gemini Helper と連携すれば、スマホでも AI 入力が使えます。
 
 </td>
 <td width="50%" valign="top">

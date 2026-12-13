@@ -105,7 +105,7 @@ Preview changes before you push or pull. If you edited a note in both places, co
 
 Keep **double-entry books** in plain-text Beancount files in your vault, on desktop **and** mobile. Record a transaction and see how it changes your income, expenses and net worth.
 
-Import bank statements from CSV. With the optional [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) integration, a cloud model or a local model on desktop can draft entries from receipts for your review.
+Import bank statements from CSV. Connect [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) on desktop or [Gemini Helper](https://github.com/takeshy/obsidian-gemini-helper) on desktop and mobile, and a model drafts entries from text or receipts for your review. With Gemini Helper, AI entry works on your phone too.
 
 </td>
 <td width="50%" valign="top">
