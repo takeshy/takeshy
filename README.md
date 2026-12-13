@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm takeshy 👋</h1>
 
+<p align="center"><b>English</b> · <a href="https://github.com/takeshy/takeshy/blob/main/README_ja.md">日本語</a></p>
+
 <p align="center">
   Software engineer in Yokohama, Japan — building <b>local-first AI tooling</b><br>
   for Obsidian, the terminal, and the desktop.<br>
@@ -101,7 +103,7 @@ Preview changes before you push or pull. If you edited a note in both places, co
 
 ![Accounting showing recent transactions and monthly trends in income, expenses and net worth](https://raw.githubusercontent.com/takeshy/obsidian-accounting/main/docs/accounting.png)
 
-Keep **double-entry books** in plain-text Beancount files in your vault. Record a transaction and see how it changes your income, expenses and net worth.
+Keep **double-entry books** in plain-text Beancount files in your vault, on desktop **and** mobile. Record a transaction and see how it changes your income, expenses and net worth.
 
 Import bank statements from CSV. With the optional [LLM Hub](https://github.com/takeshy/obsidian-llm-hub) integration, a cloud model or a local model on desktop can draft entries from receipts for your review.
 
